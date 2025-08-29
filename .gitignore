@@ -1,0 +1,38 @@
+# ---- Rust ----
+# Compiled files
+target/
+debug/
+release/
+
+# Build artifacts from cargo
+**/*.rs.bk
+
+# Rust coverage tools
+*.profraw
+*.profdata
+
+# ---- IDEs & Editors ----
+# VSCode
+.vscode/
+
+# JetBrains / CLion
+.idea/
+
+# Neovim / Vim
+*.swp
+*.swo
+.session
+.netrwhist
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+
+# ---- Misc ----
+# Local env/config
+.env
+.env.*
+
